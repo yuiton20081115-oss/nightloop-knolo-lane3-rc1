@@ -1,0 +1,70 @@
+[
+  {
+    "batch": "GI42",
+    "as_of": "2026-10-02T09:59:59Z",
+    "decision": "HOLD",
+    "reasons": [
+      "L18 MISSING BQ",
+      "NOT_YET_VALID"
+    ],
+    "warrant": "W7",
+    "snapshot": "59f9a17ccf37f92b451e6ecf9c5467dd4800d908c3ccd8c7eeec93050cc89726",
+    "allocated_cents": null
+  },
+  {
+    "batch": "GI42",
+    "as_of": "2026-10-02T10:00:00Z",
+    "decision": "HOLD",
+    "reasons": [
+      "NOT_YET_VALID"
+    ],
+    "warrant": "W7",
+    "snapshot": "848a1d90c066660484c041941254b188c69de560d8c73040b0f2c8406d3018cd",
+    "allocated_cents": {
+      "AR": 6670,
+      "BQ": 3334,
+      "CI": 1501
+    }
+  },
+  {
+    "batch": "GI42",
+    "as_of": "2026-10-02T11:00:00Z",
+    "decision": "READY",
+    "reasons": [],
+    "warrant": "W7",
+    "snapshot": "848a1d90c066660484c041941254b188c69de560d8c73040b0f2c8406d3018cd",
+    "allocated_cents": {
+      "AR": 6670,
+      "BQ": 3334,
+      "CI": 1501
+    }
+  },
+  {
+    "batch": "GI42",
+    "as_of": "2026-10-02T11:59:59Z",
+    "decision": "READY",
+    "reasons": [],
+    "warrant": "W7",
+    "snapshot": "848a1d90c066660484c041941254b188c69de560d8c73040b0f2c8406d3018cd",
+    "allocated_cents": {
+      "AR": 6670,
+      "BQ": 3334,
+      "CI": 1501
+    }
+  },
+  {
+    "batch": "GI42",
+    "as_of": "2026-10-02T12:00:00Z",
+    "decision": "HOLD",
+    "reasons": [
+      "EXPIRED"
+    ],
+    "warrant": "W7",
+    "snapshot": "848a1d90c066660484c041941254b188c69de560d8c73040b0f2c8406d3018cd",
+    "allocated_cents": {
+      "AR": 6670,
+      "BQ": 3334,
+      "CI": 1501
+    }
+  }
+]

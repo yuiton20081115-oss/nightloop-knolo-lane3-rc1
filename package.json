@@ -1,0 +1,21 @@
+{
+  "name": "nightloop-transit-evidence",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "test": "python3 -B -m unittest discover -s test -v",
+    "case": "python3 -B settlement.py",
+    "verify": "python3 -B replay.py verify",
+    "rebuild": "python3 -B replay.py rebuild"
+  },
+  "devDependencies": {
+    "@knolo/cli": "6.2.11",
+    "@knolo/mcp": "0.2.4",
+    "@knolo/box": "0.1.2",
+    "@knolo/core": "6.2.4"
+  }
+}

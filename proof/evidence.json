@@ -1,0 +1,30 @@
+{
+  "compact": {
+    "query": "service clock residual tie",
+    "objectId": "sha256-01aaff9395215e3ba2045b7e3ac6078731d6fd4fc7c0a7a2327c6b9c2c3c4281",
+    "locator": "lines 1-31",
+    "planRoot": "sha256-50b97b08b568b5b7cbb322fa58b46e49a2afd8cc289d6c94604bedae75f21ef6",
+    "resultRoot": "sha256-b2e23a75d94c745d5bd55b2d79e2c3eef49c6619eb56b5ab4f97ad8ae2bcea77"
+  },
+  "charges": {
+    "query": "overnight invoice register",
+    "objectId": "sha256-0d91b9e9c00a1bff1535f9c5ec33f888f731122e907b20252766c56d98846ef7",
+    "locator": "lines 1-15",
+    "planRoot": "sha256-d1a291c2e8989bf8ef542a0c8e7caca362f5496952c5a81136a6e0109b0da74e",
+    "resultRoot": "sha256-5077386a299b4b1ff3dc84071e421b19121e76c847796e0e62a33b59b00d0192"
+  },
+  "meters": {
+    "query": "lift meter attestation",
+    "objectId": "sha256-97dc1a67b0733740409aece02785022382491d9211052d282c87a332437651f7",
+    "locator": "lines 1-28",
+    "planRoot": "sha256-be4c551506914441a623175a22ebd00f1f141f73855abeb76af674991e0b17b3",
+    "resultRoot": "sha256-b2bbd223ef7727ad22f312f2f1f570bad3b474403f916b4ec840d3f8ff8691e4"
+  },
+  "release": {
+    "query": "noon approval expiry",
+    "objectId": "sha256-45a0500fc595e4a84365163b6d824854f827eb33583e928403a11d907c458573",
+    "locator": "lines 1-22",
+    "planRoot": "sha256-535e1bc5d93d708e82ca0515a89d3a70ced53efb404ae97dda7257876e1d5e10",
+    "resultRoot": "sha256-5678ab3933cf7118ba7d2777e8f4180a7819882ae498c1083eb14db487992267"
+  }
+}

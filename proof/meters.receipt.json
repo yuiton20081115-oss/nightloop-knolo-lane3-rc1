@@ -1,0 +1,104 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "55ce81cf592032792445bb38529bfdb812f9f1315c7a738e0c0461f30c0671d8",
+    "stateRoot": "sha256-0adf8612fcdb672b652c0b0154c5f4fdba87987abc95d53a28e8ae4f137ee1aa"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_ea605272cea14ea4a9b7bf4b",
+    "createdAt": "2026-12-31T00:34:29.967Z",
+    "imageId": "nightloop",
+    "byteSha256": "55ce81cf592032792445bb38529bfdb812f9f1315c7a738e0c0461f30c0671d8",
+    "stateRoot": "sha256-0adf8612fcdb672b652c0b0154c5f4fdba87987abc95d53a28e8ae4f137ee1aa",
+    "query": "lift meter attestation",
+    "match": "all",
+    "hitCount": 1,
+    "durationMs": 54,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-0adf8612fcdb672b652c0b0154c5f4fdba87987abc95d53a28e8ae4f137ee1aa",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 1,
+        "textQuery": {
+          "mode": "all",
+          "terms": [
+            {
+              "text": "lift",
+              "phrase": false
+            },
+            {
+              "text": "meter",
+              "phrase": false
+            },
+            {
+              "text": "attestation",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-be4c551506914441a623175a22ebd00f1f141f73855abeb76af674991e0b17b3",
+      "hits": [
+        {
+          "objectId": "sha256-97dc1a67b0733740409aece02785022382491d9211052d282c87a332437651f7",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-b2bbd223ef7727ad22f312f2f1f570bad3b474403f916b4ec840d3f8ff8691e4"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-0adf8612fcdb672b652c0b0154c5f4fdba87987abc95d53a28e8ae4f137ee1aa",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-be4c551506914441a623175a22ebd00f1f141f73855abeb76af674991e0b17b3",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-97dc1a67b0733740409aece02785022382491d9211052d282c87a332437651f7",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-4d00a4ff3f9354cc63de944ed98afb3b05eb64424b54ef888d130d20eefc05cc"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-97dc1a67b0733740409aece02785022382491d9211052d282c87a332437651f7",
+        "start": 0,
+        "end": 1316
+      }
+    ]
+  }
+}

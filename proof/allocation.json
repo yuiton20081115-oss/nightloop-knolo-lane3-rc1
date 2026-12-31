@@ -1,0 +1,131 @@
+{
+  "batch": "GI42",
+  "as_of": "2026-10-02T11:00:00Z",
+  "decision": "READY",
+  "reasons": [],
+  "warrant": "W7",
+  "snapshot": "848a1d90c066660484c041941254b188c69de560d8c73040b0f2c8406d3018cd",
+  "allocated_cents": {
+    "AR": 6670,
+    "BQ": 3334,
+    "CI": 1501
+  },
+  "lines": [
+    {
+      "charge": "L18",
+      "cents": 503,
+      "service_day": "2026-10-01",
+      "rule": "R2",
+      "basis": "lifts",
+      "parts": {
+        "AR": {
+          "row": "M07",
+          "weight": 2,
+          "floor": 335,
+          "remainder": 1,
+          "extra": 0,
+          "cents": 335
+        },
+        "BQ": {
+          "row": "M10",
+          "weight": 0,
+          "replaces": "M08",
+          "floor": 0,
+          "remainder": 0,
+          "extra": 0,
+          "cents": 0
+        },
+        "CI": {
+          "row": "M09",
+          "weight": 1,
+          "floor": 167,
+          "remainder": 2,
+          "extra": 1,
+          "cents": 168
+        }
+      },
+      "denominator": 3,
+      "residual": 1,
+      "awards": [
+        "CI"
+      ]
+    },
+    {
+      "charge": "T17",
+      "cents": 10001,
+      "service_day": "2026-09-30",
+      "rule": "R1",
+      "basis": "scheduled_min",
+      "parts": {
+        "AR": {
+          "row": "M01",
+          "weight": 60,
+          "floor": 6000,
+          "remainder": 60,
+          "extra": 1,
+          "cents": 6001
+        },
+        "BQ": {
+          "row": "M02",
+          "weight": 30,
+          "floor": 3000,
+          "remainder": 30,
+          "extra": 0,
+          "cents": 3000
+        },
+        "CI": {
+          "row": "M03",
+          "weight": 10,
+          "floor": 1000,
+          "remainder": 10,
+          "extra": 0,
+          "cents": 1000
+        }
+      },
+      "denominator": 100,
+      "residual": 1,
+      "awards": [
+        "AR"
+      ]
+    },
+    {
+      "charge": "T18",
+      "cents": 1001,
+      "service_day": "2026-10-01",
+      "rule": "R2",
+      "basis": "actual_min",
+      "parts": {
+        "AR": {
+          "row": "M06",
+          "weight": 20,
+          "floor": 333,
+          "remainder": 40,
+          "extra": 1,
+          "cents": 334
+        },
+        "BQ": {
+          "row": "M05",
+          "weight": 20,
+          "floor": 333,
+          "remainder": 40,
+          "extra": 1,
+          "cents": 334
+        },
+        "CI": {
+          "row": "M04",
+          "weight": 20,
+          "floor": 333,
+          "remainder": 40,
+          "extra": 0,
+          "cents": 333
+        }
+      },
+      "denominator": 60,
+      "residual": 2,
+      "awards": [
+        "AR",
+        "BQ"
+      ]
+    }
+  ]
+}

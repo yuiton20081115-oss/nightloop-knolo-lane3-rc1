@@ -1,0 +1,12 @@
+{
+  "grokHome": ".",
+  "output": "out",
+  "agentId": "inspector",
+  "agents": ["inspector"],
+  "scopes": {
+    "files": {"roots": ["sources"]},
+    "skills": {"roots": []},
+    "memory": {"roots": []},
+    "transcripts": {"roots": []}
+  }
+}
